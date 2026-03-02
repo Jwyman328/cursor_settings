@@ -1,0 +1,114 @@
+[
+	{
+		"key": "ctrl+h",
+		"command": "workbench.action.focusLeftGroup",
+		"when": "editorFocus",
+	},
+	{
+		"key": "ctrl+l",
+		"command": "workbench.action.focusRightGroup",
+		"when": "editorFocus",
+	},
+	{
+		"key": "ctrl+j",
+		"command": "workbench.action.focusBelowGroup",
+		"when": "editorFocus",
+	},
+	{
+		"key": "ctrl+k",
+		"command": "workbench.action.focusAboveGroup",
+		"when": "editorFocus",
+	},
+	{
+		"key": "ctrl+t",
+		"command": "workbench.action.terminal.toggleTerminal",
+		"when": "editorFocus",
+	},
+	{
+		"key": "gd",
+		"command": "editor.action.revealDefinition",
+		"when": "editorFocus",
+	},
+	{
+		"key": "gr",
+		"command": "editor.action.goToReferences",
+		"when": "editorFocus",
+	},
+	{
+		"key": "gI",
+		"command": "editor.action.goToImplementation",
+		"when": "editorFocus",
+	},
+	{
+		"key": "ctrl+a n",
+		"command": "workbench.action.nextEditor",
+		"when": "editorTextFocus",
+	},
+	{
+		"key": "ctrl+a p",
+		"command": "workbench.action.previousEditor",
+		"when": "editorTextFocus",
+	},
+	{
+		"key": "cmd+w",
+		"command": "-workbench.action.closeActiveEditor"
+	},
+	{
+		"key": "cmd+w",
+		"command": "-workbench.action.focusSideBar",
+		"when": "editorFocus",
+	},
+	{
+		"key": "cmd+w",
+		"command": "-workbench.action.focusActiveEditorGroup",
+		"when": "sideBarFocus",
+	},
+	{
+		"key": "cmd+w",
+		"command": "workbench.action.openNextRecentlyUsedEditorInGroup",
+	},
+	{
+		"key": "cmd+shift+w",
+		"command": "workbench.action.openPreviousRecentlyUsedEditorInGroup",
+	},
+	{
+		"key": "cmd+l",
+		"command": "-composer.sendToAgent",
+		"when": "editorHasPromptBar && editorPromptBarFocused",
+	},
+	{
+		"key": "cmd+y",
+		"command": "editor.action.inlineDiffs.acceptAll",
+		"when": "editorTextFocus && inlineDiffs.activeEditorWithDiffs",
+	},
+	{
+		"key": "cmd+enter",
+		"command": "-editor.action.inlineDiffs.acceptAll",
+		"when": "editorTextFocus && inlineDiffs.activeEditorWithDiffs",
+	},
+	{
+		"key": "cmd+y",
+		"command": "composer.acceptComposerStep",
+		"when": "composerFocused || focusedView =~ /^workbench.panel.aichat.view/",
+	},
+	{
+		"key": "cmd+enter",
+		"command": "composer.acceptComposerStep",
+		"when": "composerFocused || focusedView =~ /^workbench.panel.aichat.view/",
+	},
+	{
+		"key": "ctrl+n",
+		"command": "search.action.focusNextSearchResult",
+		"when": "searchViewletVisible && searchInputBoxFocus",
+	},
+	{
+		"key": "ctrl+n",
+		"command": "search.action.focusNextSearchResult",
+		"when": "searchViewletVisible",
+	},
+	{
+		"key": "ctrl+p",
+		"command": "search.action.focusPreviousSearchResult",
+		"when": "searchViewletVisible",
+	}
+]
